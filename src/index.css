@@ -1,0 +1,9 @@
+@import "tailwindcss";
+.my-text {
+  font-family: 'Dancing Script', cursive;
+}
+
+
+html, body {
+  overflow-x: hidden;
+}
